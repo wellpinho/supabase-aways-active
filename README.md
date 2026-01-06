@@ -168,9 +168,9 @@ Se você escolheu fazer requisições diretas ao Supabase (Opção B), precisa c
 
 1. Vá no seu repositório do GitHub
 2. Acesse **Settings** → **Secrets and variables** → **Actions**
-   ![alt text](image.png)
+   ![alt text](./assets/image.png)
 3. Clique em **New repository secret**
-   ![alt text](image-1.png)
+   ![alt text](./assets/image-1.png)
 4. Adicione os seguintes secrets:
 
 | Nome                | Valor              | Exemplo                        |
@@ -182,19 +182,19 @@ Se você escolheu fazer requisições diretas ao Supabase (Opção B), precisa c
 
 1. Acesse seu banco do supabase e procure por este icone:
 
-![alt text](image-2.png)
+![alt text](./assets/image-2.png)
 
 Clicando nele vai mostra a url que você usará para conectar no banco.
 
 2. Para criar a secret SUPABASE_ANON_KEY você encontra ela no supabase em ordem conforme as imagens:
 
-![alt text](image-3.png)
+![alt text](./assets/image-3.png)
 
-![alt text](image-4.png)
+![alt text](./assets/image-4.png)
 
-![alt text](image-5.png)
+![alt text](./assets/image-5.png)
 
-![alt text](image-6.png)
+![alt text](./assets/image-6.png)
 
 ## ✅ Testando a Configuração
 
@@ -203,19 +203,19 @@ Clicando nele vai mostra a url que você usará para conectar no banco.
 1. Vá no seu repositório do GitHub
 2. Acesse **Actions**
 
-![alt text](image-7.png)
+![alt text](./assets/image-7.png)
 
 3. Selecione o workflow **Keep Supabase Alive**
 
-![alt text](image-8.png)
+![alt text](./assets/image-8.png)
 
 4. Clique em **Run workflow** → **Run workflow**
 
-![alt text](image-9.png)
+![alt text](./assets/image-9.png)
 
 5. Aguarde a execução e verifique os logs
 
-![alt text](image-10.png)
+![alt text](./assets/image-10.png)
 
 ### Verificar Logs
 
