@@ -1,0 +1,41 @@
+# ################################################################################################################
+# Keep Supabase Alive - GitHub Actions Workflow                                                                  #
+# Criado por Wellington Pinho - wellpinho@outlook.com                                                            #
+# https://portfolio-nextjs-v2-pi.vercel.app/                                                                     #
+#                                                                                                                #
+#                        Se este tutorial te ajudou e queira fazer uma contribuição:                             #
+#                        https://www.paypal.com/donate/?hosted_button_id=NRBUMHA46XWZ4                           #
+#                                                                                                                #
+# ################################################################################################################
+
+# Objetivo: Manter o banco de dados Supabase ativo, evitando que entre em modo de hibernação.
+# Estratégia: Fazer uma requisição HTTP que executa uma query simples no banco via API
+# Use rotas da sua aplicação que interajam com o banco de dados.
+
+name: Keep Supabase Alive
+on:
+  schedule:
+    - cron: "0 12 * * *" # Roda todo dia às 12:00 UTC (9h BRT)
+  workflow_dispatch: # Permite rodar manualmente para testar
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Database (via API)
+        run: |
+          echo "🔄 Fazendo query no banco de dados..."
+
+          # Faz requisição que executa query no banco
+          http_code=$(curl -s -o /dev/null -w "%{http_code}" \
+            "https://YOUR-APP-NAME.com.br/") # Substitua pela URL da sua aplicação que interage com o Supabase
+
+          echo "📡 Status HTTP: $http_code"
+
+          if [ "$http_code" = "200" ]; then
+            echo "✅ Query executada com sucesso! Banco Supabase mantido ativo."
+            exit 0
+          else
+            echo "❌ Erro na requisição. Status: $http_code"
+            exit 1
+          fi
