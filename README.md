@@ -1,5 +1,7 @@
 # 🔄 Supabase Always Active
 
+![alt text](./assets/keep-alive-supabase.png)
+
 Mantenha seu banco de dados Supabase sempre ativo usando GitHub Actions, evitando que entre em modo de hibernação (pausa automática) no plano gratuito.
 
 ## 📋 Índice
